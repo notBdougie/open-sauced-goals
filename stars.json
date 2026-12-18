@@ -19,9 +19,9 @@
   },
   {
     "full_name": "tonsky/FiraCode",
-    "stargazers_count": 82240,
+    "stargazers_count": 82245,
     "open_issues_count": 426,
-    "forks_count": 3197
+    "forks_count": 3195
   },
   {
     "full_name": "github-craftwork/start-here",
@@ -32,7 +32,7 @@
   {
     "full_name": "graphql/graphiql",
     "stargazers_count": 16961,
-    "open_issues_count": 314,
+    "open_issues_count": 317,
     "forks_count": 1865
   },
   {
@@ -43,15 +43,15 @@
   },
   {
     "full_name": "11ty/buildawesome",
-    "stargazers_count": 20083,
-    "open_issues_count": 17,
+    "stargazers_count": 20090,
+    "open_issues_count": 15,
     "forks_count": 591
   },
   {
     "full_name": "open-sauced/open-sauced",
     "stargazers_count": 946,
     "open_issues_count": 0,
-    "forks_count": 1175
+    "forks_count": 1174
   },
   {
     "full_name": "open-sauced/slaybot",
@@ -61,19 +61,19 @@
   },
   {
     "full_name": "sindresorhus/css-in-readme-like-wat",
-    "stargazers_count": 5154,
+    "stargazers_count": 5153,
     "open_issues_count": 0,
     "forks_count": 1740
   },
   {
     "full_name": "bvaughn/react-error-boundary",
-    "stargazers_count": 7992,
+    "stargazers_count": 7991,
     "open_issues_count": 0,
     "forks_count": 235
   },
   {
     "full_name": "checkly/headless-recorder",
-    "stargazers_count": 15310,
+    "stargazers_count": 15309,
     "open_issues_count": 1,
     "forks_count": 722
   },
@@ -99,17 +99,17 @@
     "full_name": "sveltejs/sapper",
     "stargazers_count": 6905,
     "open_issues_count": 259,
-    "forks_count": 405
+    "forks_count": 404
   },
   {
     "full_name": "strapi/strapi",
-    "stargazers_count": 73627,
-    "open_issues_count": 534,
+    "stargazers_count": 73626,
+    "open_issues_count": 540,
     "forks_count": 9968
   },
   {
     "full_name": "typicode/lowdb",
-    "stargazers_count": 22577,
+    "stargazers_count": 22581,
     "open_issues_count": 1,
     "forks_count": 970
   },
@@ -127,7 +127,7 @@
   },
   {
     "full_name": "FredKSchott/snowpack",
-    "stargazers_count": 19251,
+    "stargazers_count": 19247,
     "open_issues_count": 384,
     "forks_count": 892
   },
@@ -139,9 +139,9 @@
   },
   {
     "full_name": "fatih/vim-go",
-    "stargazers_count": 16221,
+    "stargazers_count": 16222,
     "open_issues_count": 44,
-    "forks_count": 1422
+    "forks_count": 1421
   },
   {
     "full_name": "brandonweiss/charge",
@@ -151,7 +151,7 @@
   },
   {
     "full_name": "reasonml/reason",
-    "stargazers_count": 10341,
+    "stargazers_count": 10340,
     "open_issues_count": 193,
     "forks_count": 438
   },
@@ -163,8 +163,8 @@
   },
   {
     "full_name": "gatsbyjs/gatsby",
-    "stargazers_count": 55910,
+    "stargazers_count": 55907,
     "open_issues_count": 464,
-    "forks_count": 10050
+    "forks_count": 10046
   }
 ]
